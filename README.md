@@ -4,6 +4,8 @@ A free, non-profit fan game that brings Pokémon Showdown-style battles to an an
 
 **[Português (PT-BR)](#português-pt-br)**
 
+https://github.com/user-attachments/assets/5ee96dae-c843-4b7f-95ac-b7b1c20e9a92
+
 - Singles, doubles, 2 vs 2 and Free-For-All, against the CPU or online
 - **Dynamax Adventures**: Raid Dens for 1 to 4 players, with CPU partners filling empty spots, rentals, events and saved runs
 - Mega Evolution, Z-Moves, Dynamax and Terastallization, with their own animations
@@ -39,6 +41,8 @@ Pokémon and all related names are trademarks of Nintendo, Game Freak, Creatures
 ## Português (PT-BR)
 
 Um fan game gratuito e sem fins lucrativos que traz batalhas no estilo do Pokémon Showdown para um campo de batalha animado, inspirado em Black & White, feito com Godot 4.8.
+
+https://github.com/user-attachments/assets/5ee96dae-c843-4b7f-95ac-b7b1c20e9a92
 
 - Singles, doubles, 2 vs 2 e Free-For-All, contra a CPU ou online
 - **Dynamax Adventures**: Raid Dens de 1 a 4 jogadores, com parceiros da CPU nas vagas vazias, Pokémon alugados, eventos e partidas salvas
